@@ -11,12 +11,12 @@
 
 **Mac / Linux:**
 ```bash
-curl -fsSL https://raw.githubusercontent.com/jhammant/11plus-tutor/main/scripts/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/UKIQEAI/11plus-tutor/main/scripts/install.sh | bash
 ```
 
 **Windows (PowerShell):**
 ```powershell
-irm https://raw.githubusercontent.com/jhammant/11plus-tutor/main/scripts/install.ps1 | iex
+irm https://raw.githubusercontent.com/UKIQEAI/11plus-tutor/main/scripts/install.ps1 | iex
 ```
 
 No AI/LLM required - all 1,382 questions work immediately!
@@ -62,12 +62,12 @@ No AI/LLM required - all 1,382 questions work immediately!
 
 **Mac / Linux:**
 ```bash
-curl -fsSL https://raw.githubusercontent.com/jhammant/11plus-tutor/main/scripts/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/UKIQEAI/11plus-tutor/main/scripts/install.sh | bash
 ```
 
 **Windows (PowerShell):**
 ```powershell
-irm https://raw.githubusercontent.com/jhammant/11plus-tutor/main/scripts/install.ps1 | iex
+irm https://raw.githubusercontent.com/UKIQEAI/11plus-tutor/main/scripts/install.ps1 | iex
 ```
 
 The installer will:
@@ -86,7 +86,7 @@ If you prefer to install manually:
 
 ```bash
 # 1. Download the code
-git clone https://github.com/jhammant/11plus-tutor.git
+git clone https://github.com/UKIQEAI/11plus-tutor.git
 cd 11plus-tutor
 
 # 2. Set up Python
@@ -112,7 +112,7 @@ Run 11+ Tutor in a Docker container - no need to install Python or Node.js local
 **Build and run with Docker Compose (recommended):**
 ```bash
 # Clone the repository
-git clone https://github.com/jhammant/11plus-tutor.git
+git clone https://github.com/UKIQEAI/11plus-tutor.git
 cd 11plus-tutor
 
 # Build and start the container

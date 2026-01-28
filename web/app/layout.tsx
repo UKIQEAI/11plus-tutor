@@ -13,7 +13,7 @@ const font = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "11+ Tutor - Free AI-Powered Grammar School Prep",
+  title: "Learn 11+ Tutor - Free AI-Powered Grammar School Prep",
   description: "Free, open-source AI-powered 11+ exam preparation for grammar school entrance. Practice verbal reasoning, maths, and more.",
 };
 
